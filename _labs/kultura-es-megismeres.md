@@ -14,7 +14,7 @@ Az emberi nyelv közös rituálé. Olyan, mint a fogócska, a kórus föllépés
 
 ## Munkatársak
 
-- **Rácz Péter** — kutatócsoport-vezető ([személyes oldal](https://peterracz.wordpress.com/))
+- **Rácz Péter** — kutatócsoport-vezető ([személyes oldal](https://petyaracz.github.io/))
 - **Pokk Henrietta** — doktorandusz
 - **Blaskovics Ákos** — doktorandusz
 
