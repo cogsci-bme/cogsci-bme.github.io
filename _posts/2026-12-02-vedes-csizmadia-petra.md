@@ -19,4 +19,4 @@ BME F/III. ép. 2. em. 13. terem
 
 A védés magyar nyelven zajlik majd.
 
-A védés elérhetősége az ODT honlapján: [Link] (https://doktori.hu/doktori-vedesek/34749/)
+A védés elérhetősége az [ODT honlapján](https://doktori.hu/doktori-vedesek/34749/)
