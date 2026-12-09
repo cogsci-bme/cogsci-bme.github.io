@@ -1,7 +1,7 @@
 ---
 layout: post
 
-title: Balogh Blanka doktori védésé 2026 December 10
+title: Balogh Blanka doktori védése 2026 December 10
 ---
 
 

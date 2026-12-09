@@ -1,7 +1,7 @@
 ---
 layout: post
 
-title: Hámori György doktori védésé 2026 január 15
+title: Hámori György doktori védése 2027 január 15
 ---
 
 

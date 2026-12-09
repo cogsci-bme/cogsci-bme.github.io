@@ -1,7 +1,7 @@
 ---
 layout: post
 
-title: Csizmadia Petra doktori védésé 2026 December 14
+title: Csizmadia Petra doktori védése 2026 December 14
 ---
 
 

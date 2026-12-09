@@ -1,7 +1,7 @@
 ---
 layout: post
 
-title: Lencsés Anita doktori védésé 2026 január 14
+title: Lencsés Anita doktori védése 2027 január 14
 ---
 
 
