@@ -14,7 +14,7 @@ Csizmadia Petra
 című doktori dolgozatának nyilvános vitáján.
 
 A nyilvános vita ideje és helye:
-2026. december 14. hétfő, 13:00 
+2026 december 14. hétfő, 13:00 
 BME F/III. ép. 2. em. 13. terem
 
 A védés magyar nyelven zajlik majd.
