@@ -14,8 +14,9 @@ Hámori György
 című doktori dolgozatának nyilvános vitáján.
 
 A nyilvános vita ideje és helye:
-2027 január 15. péntek, 09:30
-BME H épület, 6. em. 607 (Kürschák József) terem
+
+ - 2027 január 15. péntek, 09:30
+ - BME H épület, 6. em. 607 (Kürschák József) terem
 
 A védés angol nyelven zajlik majd.
 
