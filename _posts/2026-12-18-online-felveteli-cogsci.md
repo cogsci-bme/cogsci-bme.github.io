@@ -6,7 +6,7 @@ title: Online felvételi felkészítő alkalmak a Számítógépes és kognitív
 ---
 
 
-** Érdekel az idegtudomány, és szívesen folytatnád tanulmányaidat a Számítógépes és kognitív idegtudományi MSc képzésen? **
+**Érdekel az idegtudomány, és szívesen folytatnád tanulmányaidat a Számítógépes és kognitív idegtudományi MSc képzésen?**
  Két online felvételi felkészítő alkalommal várjuk az érdeklődőket, hogy segítsünk a tájékozódásban és a felvételire  való felkészülésben.
 
 - 2027. január 20., 17:30 – Beszélgetés a szakfelelőssel és az oktatókkal
