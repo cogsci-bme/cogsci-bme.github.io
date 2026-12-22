@@ -9,7 +9,7 @@ title: Online felvételi felkészítő alkalmak a Számítógépes és kognitív
 **Érdekel az idegtudomány, és szívesen folytatnád tanulmányaidat a Számítógépes és kognitív idegtudományi MSc képzésen?**
  Két online felvételi felkészítő alkalommal várjuk az érdeklődőket, hogy segítsünk a tájékozódásban és a felvételire  való felkészülésben.
 
-- 2027 január 20., 17:30 – Beszélgetés a szakfelelőssel és az oktatókkal
+- 2027 január 20.  - 17:30 – Beszélgetés a szakfelelőssel és az oktatókkal
 
 Az első alkalom során lehetőség nyílik megismerni a képzés szakmai tartalmát, a felvételi követelményeket, valamint közvetlenül feltenni a kérdéseket a szakfelelősnek és a képzés oktatóinak.
 
@@ -17,7 +17,7 @@ Az online beszélgetés linkje: [Online felvételi előkészítő - Szamítógé
 
  
 
- - 2027 február 2. – Beszélgetés a szak jelenlegi hallgatóival
+ - 2027 február 2.  - 17:30  – Beszélgetés a szak jelenlegi hallgatóival
 
 A második alkalommal a képzés jelenlegi hallgatói osztják meg személyes tapasztalataikat a felvételiről, a tanulmányokról és a hallgatói mindennapokról. Az érdeklődők kötetlen beszélgetés keretében kaphatnak választ kérdéseikre.
 
